@@ -1,0 +1,56 @@
+{
+  "name": "create-heartjs",
+  "version": "1.0.1",
+  "description": "🫰 Create a new heartjs project with Hono, Expo, TanStack Router, and AI SDK",
+  "type": "module",
+  "bin": {
+    "create-heartjs": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "dev": "tsup src/index.ts --format esm --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "heartjs",
+    "hono",
+    "expo",
+    "tanstack",
+    "react",
+    "vite",
+    "ai",
+    "shadcn",
+    "react-native-reusables",
+    "cli",
+    "generator",
+    "scaffold"
+  ],
+  "author": "anirudhisonline",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/heartjsdev/create-heartjs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/heartjsdev/create-heartjs/issues"
+  },
+  "homepage": "https://github.com/heartjsdev/create-heartjs#readme",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "inquirer": "^9.2.12",
+    "ora": "^7.0.1"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^20.10.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
